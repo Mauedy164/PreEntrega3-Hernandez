@@ -466,19 +466,20 @@ footer {
 
 .menu {
   display: flex;
-  color: white;
+  color: #3B3B3B;
   width: 100%;
 }
 .menu__general {
-  background-color: rgba(21, 14, 210, 0.568);
+  background-color: #F6F1E7;
 }
 .menu__vegetariano {
-  background-color: rgba(210, 119, 14, 0.498);
+  background-color: #EFF0E4;
 }
 .menu__general, .menu__vegetariano {
   flex: 1;
   padding: 10px;
   text-align: center;
+  border: 1px solid #C6A15B;
 }
 .menu__general li, .menu__vegetariano li {
   list-style-type: none;
@@ -487,6 +488,10 @@ footer {
 .titulo__menu {
   font-size: 60px;
   padding-bottom: 2%;
+}
+
+.titulo__menu--general {
+  color: #A98B4F;
 }
 
 .bloque {
